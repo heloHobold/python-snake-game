@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# virtualenv
+venv/
+env/
+ENV/
+.venv/
+
+# pip
+pip-log.txt
+
+# installer logs
+pip-selfcheck.json
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# pytest
+.pytest_cache/
+
+# Byte-compiled / distribution
+build/
+dist/
+*.egg-info/
+
+# OS generated files
+Thumbs.db
+
